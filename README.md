@@ -2,6 +2,13 @@
 
 [English](#english) | [Türkçe](#türkçe)
 
+![Turna title screen / Turna başlangıç ekranı](screenshots/title.jpg)
+
+| | |
+| --- | --- |
+| ![Dusk, torii gate / Alacakaranlık, torii kapısı](screenshots/dusk-gate.jpg) | ![Polar night / Kutup gecesi](screenshots/polar-night.jpg) |
+| ![Golden hour / Altın saat](screenshots/golden-hour.jpg) | ![Red moon / Kızıl ay](screenshots/red-moon.jpg) |
+
 ## English
 
 A 2D game written in C where you fly a paper crane over hills and a lake. *Turna* is Turkish for "crane".
